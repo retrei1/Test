@@ -1,10 +1,21 @@
-on: push
+name: create .cpp
+
+on:
+  push:
+
 jobs:
-  test:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      - run: npm install && npm test
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Show files
+        run: echo "hi"
+
+      - name: Edit repository
+        run: |
+          echo "Editing files..."
+          echo '#include <iostream>' > main.cpp
+          echo 'int main() { std::cout << "Hello, World!" << std::endl; return 0; }' >> main.cpp
+          cat main.cpp
