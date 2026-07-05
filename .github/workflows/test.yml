@@ -1,1 +1,29 @@
+name: Compile and Download
 
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Create main.cpp
+        run: |
+          echo '#include <iostream>' > main.cpp
+          echo 'using namespace std;int main(){cout << "Hello, world!" << endl;}' >> main.cpp
+          
+      - name: Compile
+        run: g++ main.cpp -o main
+      
+      - name: Upload source
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-code
+          path: main.cpp
+      
+      - name: Upload binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: compiled-program
+          path: main
