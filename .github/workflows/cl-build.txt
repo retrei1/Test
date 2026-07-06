@@ -1,0 +1,13 @@
+name: Clyde
+
+on: push
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: conclusion
+        run: |
+          echo "core {/main}" > script.c
+          echo "conclusion #:hello, world!:" >> script.c
+          cat script.clyde
