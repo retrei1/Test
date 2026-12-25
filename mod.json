@@ -4,9 +4,43 @@
         "win": "2.2081",
         "android": "2.2081"
     },
-    "id": "tester.test-mod",
-    "name": "Test Mod",
+    "id": "tester.startpos-switcher",
+    "name": "StartPos Switcher",
     "version": "v1.0.0",
     "developer": "Tester",
-    "description": "A button in the main menu"
+    "description": "Switch start positions with custom buttons",
+    "settings": {
+        "opacity": {
+            "type": "int",
+            "name": "Opacity",
+            "default": 150,
+            "min": 30,
+            "max": 255,
+            "control": { "slider": true }
+        },
+        "scale": {
+            "type": "float",
+            "name": "Size",
+            "default": 1.0,
+            "min": 0.4,
+            "max": 2.0,
+            "control": { "slider": true }
+        },
+        "pos-x": {
+            "type": "int",
+            "name": "Position X (%)",
+            "default": 50,
+            "min": 0,
+            "max": 100,
+            "control": { "slider": true }
+        },
+        "pos-y": {
+            "type": "int",
+            "name": "Position Y (%)",
+            "default": 12,
+            "min": 0,
+            "max": 100,
+            "control": { "slider": true }
+        }
+    }
 }
