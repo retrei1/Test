@@ -1,0 +1,12 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "tester.test-mod",
+    "name": "Test Mod",
+    "version": "v1.0.0",
+    "developer": "Tester",
+    "description": "A button in the main menu"
+}
