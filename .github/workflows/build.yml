@@ -14,9 +14,9 @@ jobs:
         id: build
         with:
           target: Android64
+          sdk: v5.7.1
 
       - uses: actions/upload-artifact@v4
         with:
           name: test-mod
           path: ${{ steps.build.outputs.build-output }}
-          
